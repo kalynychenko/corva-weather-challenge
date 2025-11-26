@@ -1,1 +1,0 @@
-# corva-weather-challenge
